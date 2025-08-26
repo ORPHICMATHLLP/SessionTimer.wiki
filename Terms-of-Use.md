@@ -38,6 +38,4 @@ These Terms shall be governed by and construed in accordance with the laws of In
 
 9. Contact
 
-If you have any questions or concerns, please contact us:
-
-Email: yashGshah@orphicmath.com
+If you have any questions or concerns, please contact us: yashGshah@orphicmath.com
