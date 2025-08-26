@@ -1,6 +1,6 @@
-Effective Date: 27 Aug 2025
-App Name: Session Timer by OrphicMath®
-Company: ORPHICMATH LLP
+> Effective Date: 27 Aug 2025
+> App Name: Session Timer by OrphicMath®
+> Company: ORPHICMATH LLP
 
 1. Agreement to Terms
 
